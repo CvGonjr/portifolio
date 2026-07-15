@@ -1,0 +1,3 @@
+[submodule "AULAS/rag-hibrido"]
+	path = AULAS/rag-hibrido
+	url = https://github.com/CvGonjr/rag-hibrido.git
